@@ -243,7 +243,7 @@ npm run dev
 
 ## 👨‍💻 Author
 **Suhas BP**
-
+**Shreyas Soori**
 ---
 
 ## ⭐ Project highlight
